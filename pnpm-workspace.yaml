@@ -1,0 +1,5 @@
+patchedDependencies:
+  "@tanstack/react-query@4.14.5": patches/@tanstack__react-query@4.14.5.patch
+overrides:
+  # next pins postcss 8.4.31, which has open advisories
+  "next>postcss": "^8.5.23"
